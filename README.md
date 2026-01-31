@@ -16,11 +16,11 @@ Ejecuta esos scripts en tu servidor MySQL.
 ## Variables de entorno
 Crea un archivo .env dentro de la carpeta server con estos datos:
 
-DB_HOST=localhost
-DB_USER=tu_usuario
-DB_PASSWORD=tu_password
-DB_NAME=tu_base_de_datos
-DB_PORT=3306
+	- DB_HOST=localhost
+	- DB_USER=tu_usuario
+	- DB_PASSWORD=tu_password
+	- DB_NAME=tu_base_de_datos
+	- DB_PORT=3306
 
 ## Instalación y ejecución
 1) Instala dependencias del backend:
